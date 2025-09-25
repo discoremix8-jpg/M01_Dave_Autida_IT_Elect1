@@ -1,13 +1,12 @@
-import React from 'react';
-import ColorChangerApp from  './ColorChangerApp'
-import CounterApp from './CounterApp';
+import ChatScreen from './ChatScreen';
+import React from "react";
+import CommentSection from "./CommentSection";
 
-function App() {
-  return(
-  <>
-<CounterApp/>
-<ColorChangerApp/>
-</>
-  )
+export default function App() {
+  return (
+        <>
+          <ChatScreen />
+          <CommentSection />
+        </>
+    )
 }
-export default App;
